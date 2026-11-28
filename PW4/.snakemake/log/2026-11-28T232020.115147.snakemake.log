@@ -1,0 +1,59 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-28 23:20:20
+  Workflow ID: 8a616bac-057c-4b7d-a9cd-89acad389d6f
+  Platform: Linux-7.0.0-44-generic-x86_64-with-glibc2.43
+  Host: nk-HP-250R-15-6-inch-G9-Notebook-PC
+  User: nk
+  Snakemake version: 9.27.2
+  Python version: 3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]
+  Command: /home/nk/miniconda3/envs/cspc/bin/snakemake --cores 1
+  Snakefile: /home/nk/Desktop/CSPS/csps_L1/PW4/Snakefile
+  Base directory: /home/nk/Desktop/CSPS/csps_L1/PW4
+  Run directory: /home/nk/Desktop/CSPS/csps_L1/PW4
+  Working directory: /home/nk/Desktop/CSPS/csps_L1/PW4
+  Config file(s): []
+  Config MD5: 99914b932bd37a50b983c5e7c90ae93b
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job          count
+---------  -------
+fetch            1
+session_b        1
+session_a        1
+all              1
+total            4
+
+Select jobs to execute...
+Execute 1 jobs...
+[Sat Nov 28 23:20:20 2026]
+localrule session_b:
+    input: sessionB.py
+    output: results/B_agreement.csv
+    jobid: 3
+    reason: Missing output files: results/B_agreement.csv
+    resources: tmpdir=/tmp
+RuleException:
+CalledProcessError in file "/home/nk/Desktop/CSPS/csps_L1/PW4/Snakefile", line 27:
+Command 'set -euo pipefail;  python sessionB.py' returned non-zero exit status 1.
+[Sat Nov 28 23:20:20 2026]
+Error in rule session_b:
+    message: None
+    jobid: 3
+    input: sessionB.py
+    output: results/B_agreement.csv
+    shell:
+        python sessionB.py
+        (command exited with non-zero exit code)
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error messages
+Complete log(s): /home/nk/Desktop/CSPS/csps_L1/PW4/.snakemake/log/2026-11-28T232020.115147.snakemake.log
+Elapsed time: 0:00:00.750260
+WorkflowError:
+At least one job did not complete successfully.
