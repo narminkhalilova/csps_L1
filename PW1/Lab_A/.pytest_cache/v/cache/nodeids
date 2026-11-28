@@ -1,0 +1,5 @@
+[
+  "test_decay.py::test_matches_law",
+  "test_decay.py::test_rejects_negative_rate",
+  "test_decay.py::test_starts_at_n0"
+]

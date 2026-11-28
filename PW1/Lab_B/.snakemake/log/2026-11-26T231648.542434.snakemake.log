@@ -1,0 +1,43 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-26 23:16:48
+  Workflow ID: 80f47bc4-a6e1-4d88-ab81-f70ba6e5ba1c
+  Platform: Linux-7.0.0-44-generic-x86_64-with-glibc2.43
+  Host: nk-HP-250R-15-6-inch-G9-Notebook-PC
+  User: nk
+  Snakemake version: 9.27.2
+  Python version: 3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]
+  Command: /home/nk/miniconda3/envs/cspc/bin/snakemake --cores 1 figure.png
+  Snakefile: /home/nk/Desktop/CSPS/csps_L1/PW1/Lab_B/Snakefile
+  Base directory: /home/nk/Desktop/CSPS/csps_L1/PW1/Lab_B
+  Run directory: /home/nk/Desktop/CSPS/csps_L1/PW1/Lab_B
+  Working directory: /home/nk/Desktop/CSPS/csps_L1/PW1/Lab_B
+  Config file(s): []
+  Config MD5: 99914b932bd37a50b983c5e7c90ae93b
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job      count
+-----  -------
+plot         1
+total        1
+
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Nov 26 23:16:48 2026]
+localrule plot:
+    input: decay_observed.csv, plot.py
+    output: figure.png
+    jobid: 0
+    reason: Missing output files: figure.png
+    resources: tmpdir=/tmp
+[Thu Nov 26 23:16:49 2026]
+Finished jobid: 0 (Rule: plot)
+1 of 1 steps (100%) done
+Complete log(s): /home/nk/Desktop/CSPS/csps_L1/PW1/Lab_B/.snakemake/log/2026-11-26T231648.542434.snakemake.log
+Elapsed time: 0:00:00.641633
