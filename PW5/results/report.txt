@@ -1,0 +1,3 @@
+seismogram_A: P-wave at 108.42 s, S-wave at 144.08 s, distance 306 km, origin time 59.0 s, PGV 1.51 cm/s, magnitude 6.7.
+seismogram_B: P-wave at 84.25 s, S-wave at 102.43 s, distance 156 km, origin time 59.1 s, PGV 0.57 cm/s, magnitude 5.4.
+The closer earthquake is seismogram_B, the stronger one is seismogram_A.
